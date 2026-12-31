@@ -1,0 +1,7 @@
+# Nunca subir la firma
+*.jks
+*.keystore
+*.clave
+claves/
+dist/
+node_modules/
